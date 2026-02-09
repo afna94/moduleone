@@ -1,0 +1,9 @@
+# Minimal requirements for Django Leaf API
+Django==5.0.4
+djangorestframework==3.16.1
+
+# Optional: Only if you use the Jazzmin admin theme
+# django-jazzmin==3.0.0
+
+# Optional: Only if you need MySQL instead of SQLite
+# mysqlclient==2.2.4
